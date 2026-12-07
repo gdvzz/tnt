@@ -100,6 +100,58 @@ musaInfo
 
 ---
 
+## 使用参考
+
+### 查看GPU信息
+
+```bash
+mthreads-gmi
+```
+
+### 账号（用户）管理
+<br>
+以下是一些 Linux 命令汇总，供参考。
+
+
+<!-- 1、增加账号（比如账号 gdv2）： -->
+
+```bash
+sudo adduser johndoe # 增加账号 johndoe
+sudo deluser johndoe # 删除账号。加特定参数可同时删除 HOME 目录
+```
+
+```bash
+sudo usermod -aG render,video johndoe # 账号 johndoe 加入 render 和 video 组，然后就可执行 mthreads-gmi
+sudo usermod -aG docker johndoe       # 账号 johndoe 加入 docker 组，就能执行 docker 相关命令
+sudo usermod -aG sudo johndoe         # 账号 johndoe 加入 sudo 组，就能执行提权 sudo 命令
+```
+
+```bash
+sudo chown johndoe:johndoe /data/johndoe # /data/johndoe 目录的所有者改为 johndoe
+```
+
+### 容器
+
+使用1张卡：
+
+```bash
+docker run -itd --net host --runtime=mthreads \
+  --name vllm-gdv2-70-gpu0 -w /workspace \
+  -v /data:/data --shm-size=16g \
+  --entrypoint /usr/bin/sleep \
+  -e MTHREADS_VISIBLE_DEVICES=0 \
+  -e MUSA_VISIBLE_DEVICES=0 \
+  -e MTHREADS_DRIVER_CAPABILITIES=compute,utility \
+  registry.mthreads.com/mcconline/vllm-openai:v0.32.0-amd64-qy-musa5.2.0 \
+  infinity
+```
+
+> -e MTHREADS_VISIBLE_DEVICES=0 以及 -e MUSA_VISIBLE_DEVICES=0，表示使用第 0 号卡（0 到7）。
+
+[🔝](#top)
+
+---
+
 ## 参考信息
 
 1. 容器相关手册：vLLM-MT%20大模型推理服务文档V2.4-261130.pdf（请联系董老师获取）
