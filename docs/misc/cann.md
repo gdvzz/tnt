@@ -26,32 +26,16 @@ nav_order: -261215
 - 以 Windows 操作系统为例。 MacOS 也基本类似。
 
 
-## 第0步：新建目录
 
-新建目录 `CANN`，并在 `CANN` 目录下再创建2个子目录 `repo` 和 `ai`。比如，在 `C:\Users\gdv2>` 新建如下：
-
-```
-C:\USERS\GDV2\
-├─CANN
-│  ├─repo 
-│  ├─ai
-```
-
-目录用途说明：
-
-- CANN/repo：存放 git 仓库的文件。
-- CANN/ai：存放用 AtomCode（AI辅助编程工具）生成的 CANN 算子的文件。
-
-> CANN 目录的上级目录，没有要求。比如，可以在 `d:\` 或者 `d:\temp` 等新建 CANN 目录。
 
 ## 第 1 步 注册 GitCode 账号并绑定个人邮箱
 
-1. 访问 CANN 在 gitcode 上的主页：[https://gitcode.com/cann](https://gitcode.com/cann)。可以对 CANN 有初步了解。
+1. 访问 CANN 在 gitcode 上的主页：[https://gitcode.com/cann↗](https://gitcode.com/cann)。可以对 CANN 有初步了解。
 
 2. 点击 **注册**（右上角）。（已有账号的，跳过本步骤）
 
-- 填写必要的信息
-- ⚠️ 注册要求的 **用户名**，建议是“英文字母和数字”，因为你在 gitcode 上的主页就是 `https://gitcode.com/用户名`
+    - 填写必要的信息
+    - ⚠️ 注册要求的 **用户名**，建议是“英文字母和数字”，因为你在 gitcode 上的主页就是 `https://gitcode.com/用户名`
 
 3. 点击 **登录**（右上角）
 
@@ -59,23 +43,54 @@ C:\USERS\GDV2\
 
 5. 点击 **电子邮件**（左侧导航栏的第3个），然后添加邮箱，并设置**默认邮箱**（即，绑定个人邮箱）。如下图所示：
 
-![setting_email.](./cann.assets/setting_email.jpg)
+    ![setting_email.](./cann.assets/setting_email.jpg)
 
-- **默认邮箱** 只能是一个。后面将多处需要用到。（可以添加多个邮箱）
-- ✅ 默认邮箱，可以是：qq邮箱（华为建议）、163邮箱（华为建议），139邮箱（作者验证），……
-- ❌ 默认邮箱，不要是：outlook邮箱（作者验证），jiangnan.edu.cn 邮箱（华为建议），gmail（作者建议）
-- 默认邮箱，可以是/不要是，大概率和后续 CLA 签署（发验证码到邮箱）相关。比如，gitcode 邮件可到达 qq、163、139、outlook、jiangnan.edu.cn等；但 CLA 邮件无法到达 outlook 邮箱。
+    - **默认邮箱**  （上图蓝框中）只能是一个。后面将多处需要用到。（可以添加多个邮箱）（本文样例：`13951031442@139.com`）
+    - ✅ 默认邮箱，可以是：qq邮箱（华为建议）、163邮箱（华为建议），139邮箱（作者验证），……
+    - ❌ 默认邮箱，不要是：outlook邮箱（作者验证），jiangnan.edu.cn 邮箱（华为建议），gmail（作者建议）
+    - 默认邮箱，可以是/不要是，大概率和后续 CLA 签署（发验证码到邮箱）相关。比如，gitcode 邮件可到达 qq、163、139、outlook、jiangnan.edu.cn等；但 CLA 邮件无法到达 outlook 邮箱。
 
 
-## 
+## 第 2 步 签署个人贡献者协议
 
-https://clasign.osinfra.cn/sign-cla/68cbd4a3dbabc050b436cdd4/individual
+1. 访问签署页面：[https://clasign.osinfra.cn/sign-cla/68cbd4a3dbabc050b436cdd4/individual↗](https://clasign.osinfra.cn/sign-cla/68cbd4a3dbabc050b436cdd4/individual)
 
-## 第三部
+2. 在页面底部，填写：
 
-https://gitcode.com/cann/cann-outreach
+    - 姓名：**个人真实的中文姓名**
+    - 邮箱：**gitcode 绑定的默认邮箱**
+    - 验证码：检查邮件得到。如未看到，检查邮箱的垃圾邮件 / 邮箱地址是否输错，或者更换其他邮箱（详见[第 1 步 注册 GitCode 账号并绑定个人邮箱](第-1-步-注册-gitcode-账号并绑定个人邮箱) 的推荐的邮箱）。
 
-## 第4步
+## 第 3 步 Fork（复制） CANN 官方仓库到自己的仓库中
 
+1. 访问 CANN 官方仓库：[https://gitcode.com/cann/cann-outreach↗](https://gitcode.com/cann/cann-outreach)
+
+2. 点 **Fork** → “+ 创建fork”，如下图所示：
+
+    [fork](./cann.assets/fork.jpg)
+
+3. 默认值即可（项目名称 / 项目路径 / 项目介绍 / 选择要 Fork 的分支），然后点击 **创建Fork项目**
+
+## 第 4 步 安装 Git 并建立本地工作区
+
+1. 访问 [https://git-scm.com/install/windows↗](https://git-scm.com/install/windows)，安装 git。已安装 git 的同学，请跳过本步骤。
+
+2. 新建目录
+
+    新建目录 `CANN`，并在 `CANN` 目录下再创建2个子目录 `repo` 和 `ai`。比如，在 `C:\Users\gdv2>` 新建如下：
+    
+    ```
+    C:\USERS\GDV2\
+    ├─CANN
+    │  ├─repo 
+    │  ├─ai
+    ```
+    
+    目录用途说明：
+    
+    - CANN/repo：存放 git 仓库的文件。
+    - CANN/ai：存放用 AtomCode（AI辅助编程工具）生成的 CANN 算子的文件。
+    
+    > CANN 目录的上级目录，没有要求。比如，可以在 `d:\` 或者 `d:\temp` 等新建 CANN 目录。
 
 
