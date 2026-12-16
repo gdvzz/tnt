@@ -109,10 +109,10 @@ git config --global --get user.email
 3. 在 **PowerShell** 粘贴刚复制的内容，并按“回车键”执行，设置“本地用户名和邮箱”
 
     比如：（⚠️只是样例，不要复制如下2行）<br>
-    git config --global user.name <font color="red">gdv2</font> <br>
-    git config --global user.email 13951031442@139.com <br>
+    git config --global user.name <font color="red">gdv2</font> `红色应该是你自己的用户名（账号）`<br> 
+    git config --global user.email  <font color="red">13951031442@139.com</font>  `红色应该是你自己的邮箱` <br>
 
-4. 在 **PowerShell** 查看“本地用户名和邮箱”：
+4. 在 **PowerShell** 再次查看“本地用户名和邮箱”是否设置了：
 
     ```bash
 git config --global --get user.name
@@ -122,3 +122,30 @@ git config --global --get user.email
 
 <!-- git config --global --unset user.name
 git config --global --unset user.email -->
+
+## 第 6 步 在 repo 文件夹中克隆自己的 Fork
+
+1. 在 **PowerShell** 中切换到 **repo** 目录。比如：
+
+    ```bash
+PS C:\Users\gdv2> cd .\CANN\repo\
+PS C:\Users\gdv2\CANN\repo> 
+    ```
+
+2. 复制仓库地址（如下蓝框内容）：
+
+    ![clone](./cann.assets/clone.jpg)
+
+3. 在 PowerShell 执行 git clone
+
+    ```bash
+git clone --no-checkout 你的仓库地址
+    ```
+
+    比如：<br>
+
+    git clone --no-checkout https://gitcode.com/<font color="red">gdv2/</font>cann-outreach.git `红色应该是你自己的用户名（账号）`<br>
+
+    执行输出样例：
+    
+    ![clone](./cann.assets/clone2.jpg)
