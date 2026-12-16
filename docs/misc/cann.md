@@ -26,6 +26,15 @@ nav_order: -261215
 - 以 Windows 11 操作系统为例。 MacOS 也基本类似。
 - PowerShell 7。其他版本的 PowerShell 也可以。
 
+大致流程：
+
+- 将云上的华为CANN官方 git 仓库，fork 到云上的自己的 git 仓库，得到副本
+- 将云上的自己的副本 git 仓库，clone（复制）到个人电脑的本地 git 仓库
+- 在个人电脑上，介绍 AI 编程工具（atomcode）开发一个新的 CANN 算子代码
+- 将新的 CANN 算子代码，提交到个人电脑的本地 git 仓库
+- 将个人电脑的本地 git 仓库，push（推送）到云上的自己的副本 git 仓库
+- 再向云上的华为CANN官方 git 仓库，发起 pull request（合并请求）
+
 ---
 
 ## 第 1 步 注册 GitCode 账号并绑定个人邮箱
