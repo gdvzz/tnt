@@ -169,6 +169,8 @@ git status
 
 1. 在 **PowerShell** 中切换目录到此次培训活动的目录，比如：
 
+    ![cd_nju](./cann.assets/cd_nju.jpg)
+
 2. 新建个人文件夹。新文件夹用“个人姓名的拼音”。比如：
 
     ```bash
@@ -180,3 +182,21 @@ mkdir 个人姓名的拼音
     mkdir <font color="red">dongjunjie</font> `红色是你的姓名的拼音`
 
     ⚠️ 如果文件夹已存在，可以在“个人姓名的拼音”后面增加 `01` 或 `02` 等数字后，再尝试创建文件夹 
+
+## 第 9 步 在 PowerShell 中安装 AtomCode
+
+1. 在 **PowerShell** 中安装 AtomCode：
+
+    ```bash
+irm https://raw.atomgit.com/atomgit_atomcode/atomcode/raw/main/scripts/install.ps1 | iex
+    ```
+
+## 第 10 步 在 ai 文件夹中启动 AtomCode
+
+1. 在 **PowerShell** 执行 `cd` 切换到 `ai` 目录
+
+2. 执行以下指令启动 atomcode：
+
+    ```bash
+atomcode
+    ```
