@@ -200,3 +200,13 @@ irm https://raw.atomgit.com/atomgit_atomcode/atomcode/raw/main/scripts/install.p
     ```bash
 atomcode
     ```
+
+## 第 11 步 登录 AtomCode 并找到输入框
+
+1. 首次启动要求“使用 AtomGit 账号登录”
+
+2. 在浏览器中按提示登录并授权
+
+3. 输入框输入“你好”，确保 atomcode 能正常工作。如下图所示：
+
+    ![atomcode_hello](./cann.assets/atomcode_hello.jpg)
