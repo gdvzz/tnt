@@ -273,21 +273,25 @@ atomcode
     - **CMakeLists.txt 文件**：构建配置 注意大小写
     - **README.md 文件**：功能 环境 编译与验证说明
 
+---
+
 ## 第 15 步 把完整算子目录复制到个人文件夹
 
 1. 在 **PowerShell** 中切换到 `ai` 目录
 
 2. 复制 add_custom 目录到“个人文件夹”
 
-```
+    ```bash
 cp -r .\add_custom\ ..\repo\cann-outreach\2026\regional-outreach\jiangsu\CANN-Campus-Tour_Nanjing-University-Session\个人文件夹
-```
+    ```
 
-比如：<br>
+    比如：
 
-cp -r .\add_custom\ ..\repo\cann-outreach\2026\regional-outreach\jiangsu\CANN-Campus-Tour_Nanjing-University-Session\<font color="red">dongjunjie01</font> `红字要替换为你的个人文件夹`
+    cp -r .\add_custom\ ..\repo\cann-outreach\2026\regional-outreach\jiangsu\CANN-Campus-Tour_Nanjing-University-Session\<font color="red">dongjunjie01</font> `红字要替换为你的个人文件夹`
 
     ✅ 或者，在“文件管理器”的图形界面中进行复制操作。
+
+---
 
 ## 第 16 步 回到个人文件夹上一级并精确 add + 第 17 步 用 git status 查看待提交文件
 
@@ -309,7 +313,6 @@ git status
 Untracked files:
   (use "git add <file>..." to include in what will be committed)
         dongjunjie01/
-
     ```
 
     > 样例 <font color="red">`dongjunjie01/`</font> 就是个人文件夹。以你实际的个人文件夹为准。
@@ -319,7 +322,7 @@ Untracked files:
 3. 执行 git add
 
     ```bash
-git add “个人文件夹”
+git add "个人文件夹"
     ```
 
     比如：
@@ -343,3 +346,33 @@ git commit -m "【2026江苏昇腾CANN高校开发者训练营-江南大学专�
     比如：
 
     git commit -m "【2026江苏昇腾CANN高校开发者训练营-江南大学专场】<font color="red">董俊杰</font>" `红色字体替换为你的真实的中文个人姓名`    
+
+---
+
+## 第 19 步 推送作业到个人仓库
+
+1. 在 **PowerShell** 执行 git push：
+
+    ```bash
+git push
+    ```
+
+✳️ 首次 git push 时，要求输入 “用户名 username”和“密码 password”。
+
+**1、“用户名 username”**：输入 gitcode.com 的用户名
+
+**2、“密码 password”**
+
+    - 点击 **头像**（右上角） → 点击 **个人设置**
+
+    - 点击 **访问令牌**（左侧导航栏的第8个）→ **+新建访问令牌**（右上角）
+
+    - **令牌名称**：输入 `token01`
+
+    - 点击 ***新建访问令牌*（在底部）
+
+    - 复制蓝框内的一串字符（如下图）
+
+    [token](./cann.assets/token.jpg)
+
+    - 粘贴在“密码 password”那里，作为密码
