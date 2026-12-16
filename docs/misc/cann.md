@@ -59,7 +59,7 @@ nav_order: -261215
 
     - 姓名：**个人真实的中文姓名**
     - 邮箱：**gitcode 绑定的默认邮箱**
-    - 验证码：检查邮件得到。如未看到，检查邮箱的垃圾邮件 / 邮箱地址是否输错，或者更换其他邮箱（详见[第 1 步 注册 GitCode 账号并绑定个人邮箱](第-1-步-注册-gitcode-账号并绑定个人邮箱) 的推荐的邮箱）。
+    - 验证码：检查邮件得到。如未看到，检查邮箱的垃圾邮件 / 邮箱地址是否输错，或者更换其他邮箱（详见“第 1 步 注册 GitCode 账号并绑定个人邮箱”推荐的邮箱）。
 
 ## 第 3 步 Fork（复制） CANN 官方仓库到自己的仓库中
 
@@ -154,15 +154,29 @@ git clone --no-checkout 你的仓库地址
 
 1. 在 **PowerShell** 中切换目录到 `repo/cann-outreach`，比如：
 
-[cd_cann-outreach](./cann.assets/cd_cann-outreach.jpg)
+    ![cd_cann-outreach](./cann.assets/cd_cann-outreach.jpg)
 
 
 2. 在 **PowerShell**中，依次执行以下命令：
 
     ```bash
 git sparse-checkout set --cone --sparse-index 2026/regional-outreach/jiangsu/CANN-Campus-Tour_Nanjing-University-Session
-
 git checkout master
-
 git status
     ```
+
+## 第 8 步 在培训活动目录中新建个人文件夹
+
+1. 在 **PowerShell** 中切换目录到此次培训活动的目录，比如：
+
+2. 新建个人文件夹。新文件夹用“个人姓名的拼音”。比如：
+
+    ```bash
+mkdir 个人姓名的拼音
+    ```
+
+    比如：（⚠️ 只是样例，不要复制如下2行）
+
+    mkdir <font color="red">dongjunjie</font> `红色是你的姓名的拼音`
+
+    ⚠️ 如果文件夹已存在，可以在“个人姓名的拼音”后面增加 `01` 或 `02` 等数字后，再尝试创建文件夹 
