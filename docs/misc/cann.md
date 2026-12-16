@@ -144,8 +144,25 @@ git clone --no-checkout 你的仓库地址
 
     比如：<br>
 
-    git clone --no-checkout https://gitcode.com/<font color="red">gdv2/</font>cann-outreach.git `红色应该是你自己的用户名（账号）`<br>
+    git clone --no-checkout https://gitcode.com/<font color="red">gdv2</font>/cann-outreach.git `红色应该是你自己的用户名（账号）`<br>
 
     执行输出样例：
-    
+
     ![clone](./cann.assets/clone2.jpg)
+
+## 第 7 步 打开仓库文件夹并检出本场活动目录
+
+1. 在 **PowerShell** 中切换目录到 `repo/cann-outreach`，比如：
+
+[cd_cann-outreach](./cann.assets/cd_cann-outreach.jpg)
+
+
+2. 在 **PowerShell**中，依次执行以下命令：
+
+    ```bash
+git sparse-checkout set --cone --sparse-index 2026/regional-outreach/jiangsu/CANN-Campus-Tour_Nanjing-University-Session
+
+git checkout master
+
+git status
+    ```
