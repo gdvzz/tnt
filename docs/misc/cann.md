@@ -8,11 +8,11 @@ nav_order: -261215
 
 # CANN算子AI编程体验
 {: .no_toc }
-`更新-261214` \| `发布-261214`
+`更新-261216` \| `发布-261214`
 
 <!--  -->
 <details markdown="block">
-  <summary>✳️ toc</summary>
+  <summary>✳️ 目录</summary>
 - TOC
 {:toc}
 </details>
@@ -23,7 +23,8 @@ nav_order: -261215
 <br>
 本文简要描述如何用AI辅助编程生成CANN算力的操作。有如下约定：
 
-- 以 Windows 操作系统为例。 MacOS 也基本类似。
+- 以 Windows 11 操作系统为例。 MacOS 也基本类似。
+- PowerShell 7。其他版本的 PowerShell 也可以。
 
 ---
 
@@ -78,6 +79,12 @@ nav_order: -261215
 ## 第 4 步 安装 Git 并建立本地工作区
 
 1. 访问 [https://git-scm.com/install/windows↗](https://git-scm.com/install/windows)，安装 git。已安装 git 的同学，请跳过本步骤。
+
+    或者从学院机房下载：（要连校园网）
+
+    ```bash
+wget http://172.18.144.18:8102/Git-2.56.1.2-64-bit.exe
+    ```
 
 2. 新建目录
 
@@ -357,13 +364,12 @@ git commit -m "【2026江苏昇腾CANN高校开发者训练营-江南大学专�
 git push
     ```
 
-✳️ 首次 git push 时，要求输入 “用户名 username”和“密码 password”。
+✳️ git push 时，如要求输入 “用户名 username”和“密码 password”，请参考如下步骤：
 
 **1、“用户名 username”**：输入 gitcode.com 的用户名
 
 **2、“密码 password”：**
 
-- adsf 
 - 点击 **头像**（右上角） → 点击 **个人设置**
 - 点击 **访问令牌**（左侧导航栏的第8个）→ **+新建访问令牌**（右上角）
 - **令牌名称**：输入 `token01`
@@ -392,21 +398,30 @@ git push
 
     比如：【2026江苏昇腾CANN高校开发者训练营-江南大学专场】<font color="red">董俊杰</font>" `红色字体替换为你的真实的中文个人姓名`   
 
-    [pr2](./cann.assets/pr2.jpg)
+    ![pr2](./cann.assets/pr2.jpg)
 
 4. 点击 **创建**（靠近底部）
 
 5. 复制浏览器地址（**PR地址**）（如下图绿框），发给董俊杰老师（13951031442，手机微信同号）
 
-    [pr3](./cann.assets/pr3.jpg)
+    ![pr3](./cann.assets/pr3.jpg)
 
 ---
 
-## 4个信息：发给董俊杰老师（13951031442，手机微信同号）
+## ✅ 4个信息：发给董俊杰老师（13951031442，手机微信同号）
 
 1. **PR地址**：类似 `https://gitcode.com/cann/cann-outreach/pull/8050`
 2. **姓名**
 3. **学号**
 4. **gitcode.com 的用户名（账号）**
+
+---
+
+## 参考信息
+
+- 如有需要可参考：[CANN算子开发实操手册.docx](./cann.assets/CANN算子开发实操手册.docx)
+- 操作过程中，如需协助，可联系：董俊杰老师（13951031442，手机微信同号）
+- 华为人才在线 - [Ascend C算子开发教程（初级）↗](https://e.huawei.com/cn/talent/ict-academy/#/ict-courses-detail?courseId=--qJfMXN5PshkH3F9Yreg8CfVp8)
+- 华为人才在线 - [Ascend C算子开发教程（中级）↗](https://e.huawei.com/cn/talent/ict-academy/#/ict-courses-detail?courseId=A4B6pkf6IKjdrM5n4JlCX-Hxke4)
 
 <span style="font-size:12px; color:#999">THE END</span>
