@@ -67,7 +67,7 @@ nav_order: -261215
 
 2. 点 **Fork** → “+ 创建fork”，如下图所示：
 
-    [fork](./cann.assets/fork.jpg)
+    ![fork](./cann.assets/fork.jpg)
 
 3. 默认值即可（项目名称 / 项目路径 / 项目介绍 / 选择要 Fork 的分支），然后点击 **创建Fork项目**
 
@@ -93,4 +93,32 @@ nav_order: -261215
     
     > CANN 目录的上级目录，没有要求。比如，可以在 `d:\` 或者 `d:\temp` 等新建 CANN 目录。
 
+## 第 5 步 配置本地用户名和邮箱
 
+1. 在 **PowerShell** 查看“本地用户名和邮箱”：
+
+    ```bash
+git config --global --get user.name
+git config --global --get user.email
+    ```
+
+2. 在自己fork（复制）的仓库页面，点 **Clone**，然后复制蓝框内的 2行 git config 内容。如下图所示：
+
+    ![config_name_email](./cann.assets/config_name_email.jpg)
+
+3. 在 **PowerShell** 粘贴刚复制的内容，并按“回车键”执行，设置“本地用户名和邮箱”
+
+    比如：（⚠️只是样例，不要复制如下2行）<br>
+    git config --global user.name <font color="red">gdv2</font> <br>
+    git config --global user.email 13951031442@139.com <br>
+
+4. 在 **PowerShell** 查看“本地用户名和邮箱”：
+
+    ```bash
+git config --global --get user.name
+git config --global --get user.email
+    ```
+
+
+<!-- git config --global --unset user.name
+git config --global --unset user.email -->
