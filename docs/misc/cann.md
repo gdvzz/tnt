@@ -30,7 +30,7 @@ nav_order: -261215
 
 - 将云上的华为CANN官方 git 仓库，fork 到云上的自己的 git 仓库，得到副本
 - 将云上的自己的副本 git 仓库，clone（复制）到个人电脑的本地 git 仓库
-- 在个人电脑上，介绍 AI 编程工具（atomcode）开发一个新的 CANN 算子代码
+- 在个人电脑上，借助 AI 编程工具（atomcode）开发一个新的 CANN 算子代码
 - 将新的 CANN 算子代码，提交到个人电脑的本地 git 仓库
 - 将个人电脑的本地 git 仓库，push（推送）到云上的自己的副本 git 仓库
 - 再向云上的华为CANN官方 git 仓库，发起 pull request（合并请求）
