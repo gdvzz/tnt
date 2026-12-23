@@ -52,16 +52,16 @@ nav_order: -261223
 
 **3、配置 vpn 软件**
 
-- 点击 **+新建链接**
+点击“+新建链接”
 
-    ![vpn1](./mts4k4stu.assets/vpn1.jpg)
+![vpn1](./mts4k4stu.assets/vpn1.jpg)
 
-- 填写 **远程网关**
+填写“远程网关”
 
 地址：<font color="#0070c0">1.183.209.1</font><br>
 端口：<font color="#0070c0">6443</font>
 
-    ![vpn2](./mts4k4stu.assets/vpn2.jpg)
+![vpn2](./mts4k4stu.assets/vpn2.jpg)
 
 **4、连接 vpn**    
 
@@ -76,7 +76,6 @@ vpn 用户名 / 密码，通过私信方式发送。 ⚠️ **请勿扩散**
 通过个人电脑上的 **终端terminal**，执行如下命令登录服务器。比如：
 
 ```bash
-
 ssh -p <端口号> <用户名>@IP地址
 ```
 
@@ -90,11 +89,46 @@ s4000 服务器的端口号、用户名、初始密码、IP地址，通过私信
 
 或者使用其他软件，比如 MobaXterm（使用 Windows 系统）。更多详情请参考：[MobaXterm指南-ssh登录↗]。
 
-### 上传下载
+### 下载
 
-拷贝输出:   scp -P 2225 -r weihaodong@10.123.0.81:/data ./
-拷贝单个:   scp -P 2225 weihaodong@10.123.0.81:/data/result.json ./
+**下载整个 data 目录：**
 
+```bash
+scp -P <端口号> -r <用户名>@IP地址:/data ./
+```
+
+比如：
+
+scp -P <font color="red">1234</font> -r <font color="red">zhangsan</font>@<font color="red">10.10.10.10</font>:/data ./ `红色文字替换为真实的端口号、用户名、IP地址`
+
+> 假设 s4000 服务器的端口号是 `1234`，用户名是 `zhangsan`，s4000 服务器的 IP 地址是 `10.10.10.10`
+
+> `-P` P是大写。ssh 中的 p 是小写。
+
+**下载 data 目录中的某个文件（比如 result.json）：**
+
+```bash
+scp -P <端口号> -r <用户名>@IP地址:/data/result.json ./
+```
+
+比如：
+
+scp -P <font color="red">1234</font> -r <font color="red">zhangsan</font>@<font color="red">10.10.10.10</font>:/data/result.json ./ `红色文字替换为真实的端口号、用户名、IP地址`
+
+> 假设 s4000 服务器的端口号是 `1234`，用户名是 `zhangsan`，s4000 服务器的 IP 地址是 `10.10.10.10`
+
+> `-P` P是大写。ssh 中的 p 是小写。
+
+<br>
+**‼️ 如果文件很大，不要直接下载到本机。直接下载就是使用了 vpn，vpn 的速度较慢。可以的方式：先下载到公网服务器/公网存储，然后从公网服务器/公网存储下载到本机。‼️**
+
+除了 scp，还可以使用其他软件，比如 MobaXterm（使用 Windows 系统）。更多详情请参考：[MobaXterm指南-传文件↗]。
+
+### 上传
+
+和下载类似。此处从略。
+
+[🔝](#top)
 
 ---
 
@@ -115,3 +149,4 @@ s4000 服务器的端口号、用户名、初始密码、IP地址，通过私信
 
 <!--  -->
 [MobaXterm指南-ssh登录↗]: https://tnt.gdvzz.com/aikit/mobaxtermug.html#ssh
+[MobaXterm指南-传文件↗]: https://tnt.gdvzz.com/aikit/mobaxtermug.html#sftp
